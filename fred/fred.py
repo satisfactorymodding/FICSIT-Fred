@@ -18,7 +18,8 @@ import sqlobject as sql
 from nextcord.ext import commands
 
 from . import config
-from .cogs import crashes, mediaonly, webhooklistener, welcome, levelling
+from .cogs import crashes, mediaonly, webhooklistener, welcome
+# from .cogs import levelling
 from .fred_commands import Commands, FredHelpEmbed
 from .libraries import createembed, common
 
@@ -108,7 +109,7 @@ class Bot(commands.Bot):
         self.add_cog(mediaonly.MediaOnly(self))
         self.add_cog(crashes.Crashes(self))
         self.add_cog(welcome.Welcome(self))
-        self.add_cog(levelling.Levelling(self))
+        # self.add_cog(levelling.Levelling(self))
 
         self.logger.info("Successfully set up cogs")
 

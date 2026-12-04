@@ -6,7 +6,12 @@ from .fred import Bot, nextcord
 
 async def a_main():
     intents = nextcord.Intents(
-        guilds=True, members=True, messages=True, message_content=True, emojis_and_stickers=True, reactions=True
+        guilds=True,
+        # members=True,
+        messages=True,
+        message_content=True,
+        emojis_and_stickers=True,
+        reactions=True,
     )
 
     client = Bot("?", help_command=None, intents=intents, chunk_guilds_at_startup=False)
